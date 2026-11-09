@@ -176,6 +176,10 @@ const SECTIONS: Section[] = [
         t: "p",
         text: "The inclusion of a third-party link does not necessarily constitute an endorsement or guarantee of that provider.",
       },
+      {
+        t: "p",
+        text: "Google Maps is a separate third-party service provided by Google. When the App links to or opens Google Maps for directions, that service is governed by Google's own terms and privacy policy. We do not control and are not responsible for Google Maps' directions, routing, traffic information, estimated travel times, availability, or any errors or interruptions in that service.",
+      },
     ],
   },
   {
@@ -222,6 +226,21 @@ const SECTIONS: Section[] = [
       {
         t: "p",
         text: "This cap applies to all of your claims combined, not separately to each claim, and covers claims arising from the App's information, features, errors, omissions, and third-party services or integrations, to the maximum extent permitted by law.",
+      },
+      {
+        t: "p",
+        text: "To the maximum extent permitted by applicable law, we are not responsible for losses or damages arising from:",
+      },
+      {
+        t: "list",
+        items: [
+          "Incorrect, incomplete, or outdated attraction, hotel, restaurant, or destination information.",
+          "Changes to operating hours, admission prices, or availability.",
+          "Closures, cancellations, construction, or service disruptions.",
+          "Inaccurate or outdated travel times, routes, or directions.",
+          "Missed reservations, events, connections, or activities.",
+          "Injuries, accidents, theft, or other incidents occurring during your travel.",
+        ],
       },
       {
         t: "p",
