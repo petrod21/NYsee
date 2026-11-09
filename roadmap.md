@@ -14,4 +14,5 @@
 - [x] First-launch Terms acceptance screen + acceptance record (version, date/time, status) on device
 - [ ] Re-publish so /terms-of-use goes live at nysee.lovable.app/terms-of-use — user must press Publish
 - [x] Apply legal assessment to Terms: no-professional-advice, third-party non-control, aggregate liability cap, assumption-of-risk list, individual-operator clarification; bumped Terms version to 2026-11-02
+- [x] Cover checklist A–F in Terms: explicit liability exclusions list, itinerary-accuracy disclaimer, Google Maps disclaimer, assumption of risk, indemnification, arbitration provision; bump Terms version
 
