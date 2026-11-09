@@ -448,7 +448,7 @@ const SECTIONS: Section[] = [
   },
   {
     n: 17,
-    title: "Governing Law and Disputes",
+    title: "Governing Law and Dispute Resolution",
     blocks: [
       {
         t: "p",
@@ -456,11 +456,23 @@ const SECTIONS: Section[] = [
       },
       {
         t: "p",
-        text: "Subject to applicable law, disputes relating to these Terms or the App shall be brought in the state or federal courts located in California, and the parties consent to the jurisdiction of those courts.",
+        text: "To the extent permitted by applicable law, any dispute, claim, or controversy arising out of or relating to these Terms or the App that cannot be resolved informally shall be resolved by binding individual arbitration administered by the American Arbitration Association under its Consumer Arbitration Rules, rather than in court, except that either party may bring an individual claim in small claims court if it qualifies.",
       },
       {
         t: "p",
-        text: "Nothing in this section deprives consumers of mandatory rights or protections available under the laws of their place of residence or other applicable law.",
+        text: "Arbitration will take place on an individual basis only. To the extent permitted by applicable law, you and the Developer each waive any right to participate in a class action, class arbitration, or other representative proceeding.",
+      },
+      {
+        t: "p",
+        text: "You may opt out of this arbitration agreement by sending written notice to the contact email in Section 20 within 30 days of first accepting these Terms, stating that you opt out of arbitration. Opting out does not affect any other part of these Terms.",
+      },
+      {
+        t: "p",
+        text: "Where this arbitration provision is found unenforceable or prohibited by applicable law, disputes shall be brought in the state or federal courts located in California, and the parties consent to the jurisdiction of those courts.",
+      },
+      {
+        t: "p",
+        text: "Nothing in this section deprives consumers of mandatory rights or protections available under the laws of their place of residence or other applicable law, and nothing in this section limits any claim or remedy that cannot legally be subject to arbitration.",
       },
     ],
   },
