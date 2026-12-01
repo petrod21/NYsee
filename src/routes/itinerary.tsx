@@ -1,3 +1,4 @@
+import { formatPrice, priceNote } from "@/data/prices";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useMemo, useState } from "react";
@@ -288,6 +289,14 @@ function DayView({
                     <p className="mt-0.5 text-xs font-semibold text-muted-foreground">
                       {stop.custom ? "Hours vary — check before visiting" : formatOpeningHours(stop.id)}
                     </p>
+                    <p className="mt-0.5 text-xs font-semibold text-muted-foreground">
+                      {stop.custom ? "Prices vary — check before visiting" : (formatPrice(stop.id) ?? "Prices vary — check before visiting")}
+                    </p>
+                    {!stop.custom && priceNote(stop.id) && (
+                      <p className="text-[11px] italic text-muted-foreground">
+                        {priceNote(stop.id)} · approx., verify before visiting
+                      </p>
+                    )}
                     {!stop.custom && hoursFor(stop.id).caveat && (
                       <p className="text-[11px] italic text-muted-foreground">
                         {hoursFor(stop.id).caveat}
